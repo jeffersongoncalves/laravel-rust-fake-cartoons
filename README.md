@@ -2,6 +2,10 @@
 
 # Laravel Rust Fake Cartoons
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-fake-cartoons/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-fake-cartoons?style=flat-square)](LICENSE.md)
+
 Cartoon company names for [Laravel for Rust](https://laravel.com/rust) model factories. It adds `fake.cartoon_company()` to the factory `Faker`, which returns names like Planet Express, Krusty Krab, ACME Corporation or Stark Industries.
 
 Rust port of [jeffersongoncalves/laravel-fake-cartoons](https://github.com/jeffersongoncalves/laravel-fake-cartoons).
