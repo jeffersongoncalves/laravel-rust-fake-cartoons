@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-fake-cartoons"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Cartoon company names for Laravel for Rust model factories: fake.cartoon_company()"
@@ -9,7 +9,7 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons"
 keywords = ["laravel", "faker", "factories", "testing"]
 
 [dependencies]
-laravel-rust = { version = "0.1.3", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
