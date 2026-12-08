@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-fake-cartoons](https://github.com/jeffe
 
 ```toml
 [dev-dependencies]
-laravel-rust-fake-cartoons = { git = "https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons" }
+laravel-rust-fake-cartoons = "0.2"
 ```
 
 The crate enables `laravel-rust`'s `database-sqlite` feature, because the factory `Faker` lives behind the database feature.
