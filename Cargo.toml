@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-fake-cartoons"
+name = "jeffersongoncalves-laravel-rust-fake-cartoons"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Cartoon company names for Laravel for Rust model factories: fake.
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-fake-cartoons"
 keywords = ["laravel", "faker", "factories", "testing"]
+
+[lib]
+name = "laravel_rust_fake_cartoons"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
