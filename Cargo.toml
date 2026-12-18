@@ -12,7 +12,7 @@ keywords = ["laravel", "faker", "factories", "testing"]
 name = "laravel_rust_fake_cartoons"
 
 [dependencies]
-laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.3.0", default-features = false, features = ["database-sqlite"] }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
